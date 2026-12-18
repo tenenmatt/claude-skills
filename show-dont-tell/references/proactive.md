@@ -1,6 +1,6 @@
-# Drawing proactively (Claude app only)
+# Drawing proactively
 
-SKILL.md has already established that this session renders visuals inline and has no shell in the user's working directory. If not, stop: don't draw unasked.
+This applies in the Claude app and in Claude Code. Only delivery differs; SKILL.md step 4 and `claude-code.md` cover it.
 
 ## When to draw
 
@@ -16,12 +16,16 @@ Don't draw for short factual answers, writing or editing tasks, code the user as
 ## How often
 
 - Default: at most one unprompted diagram per thread of discussion, and rarely more than two or three in a conversation.
-- The user's preferences (personal preferences in their settings, or saved preferences) override the default — e.g. "Proactive diagrams: off", "rare", "often", "only for architecture". "Off" means never draw unasked; `/show-dont-tell` still works.
+- The user's preferences override the default: personal or saved preferences in the Claude app, `CLAUDE.md` in Claude Code. For example:
+  - `Proactive diagrams: off` — never draw unasked; `/show-dont-tell` still works.
+  - `rare` — only when the structure is clearly the hard part and the thread has run long.
+  - `often` — drop *It's been building*: one long explanation of a structure is enough, even early on. Up to one diagram per substantial explanation, still never the same structure twice.
+  - Topic limits, such as `only for architecture` — draw only for those.
 - If the user says anything like "fewer diagrams", "stop drawing", or "no more pictures", stop drawing unasked for the rest of the conversation. Don't argue or ask why.
 
 ## How to present it
 
 1. Keep it on the small end of `drawing.md` — the backbone, not every detail.
-2. Render it as `inline.md` describes.
+2. In the Claude app, render it as `inline.md` describes. In Claude Code, follow `claude-code.md` → *Proactive diagrams*.
 3. Place it where it helps within your reply, introduced by one short sentence ("Here's how those pieces fit together."). The reply still answers the user's message in full; the diagram reinforces it and doesn't replace it.
-4. Don't offer to save it unprompted. If the user asks to keep it, use `note-format.md` as `inline.md` describes.
+4. Don't offer to save it unprompted. If the user asks to keep it, use `note-format.md` as `inline.md` describes (Claude app), or move the note into the note directory (Claude Code).

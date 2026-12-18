@@ -31,3 +31,12 @@ bash "${CLAUDE_SKILL_DIR}/scripts/render.sh" "<note>.md" "<pdf dir>/<same name>.
 - Then `open` the PDF (unless told not to).
 
 Finish with one line: what was drawn and the note's path. Don't re-explain the diagram in prose — that's the point.
+
+## Proactive diagrams
+
+When you draw unasked (`proactive.md`), the user didn't ask for files, so keep it out of their way:
+
+- Write the note **and** the PDF to the session scratchpad (or `${TMPDIR:-/tmp}/show-dont-tell/`), never to the note directory above or the project.
+- Render and check the PDF as above, but don't `open` it.
+- In your reply, introduce it with one short sentence and give the PDF's full absolute path, so the user can open it with one click.
+- Move the note into the note directory only if the user asks to keep it.

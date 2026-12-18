@@ -1,6 +1,6 @@
 ---
 name: show-dont-tell
-description: Turn the current discussion (or a named aspect of it) into a mermaid diagram — drawn inline in the Claude app, or saved as a markdown note and rendered to PDF in Claude Code. Use when the user runs /show-dont-tell or asks for a diagram of the discussion. Also use proactively, but only where diagrams render inline in the conversation (the Claude app, not Claude Code), when a longer discussion reaches a point where a picture would reinforce the text — a flow or pipeline, how parts of a system interact, a lifecycle, a set of related concepts, or a recap after a long stretch. Not for quick Q&A, writing tasks, or personal conversations.
+description: Turn the current discussion (or a named aspect of it) into a mermaid diagram — drawn inline in the Claude app, or saved as a markdown note and rendered to PDF in Claude Code. Use when the user runs /show-dont-tell or asks for a diagram of the discussion. Also use proactively, in the Claude app or Claude Code, when a longer discussion reaches a point where a picture would reinforce the text — a flow or pipeline, how parts of a system interact, a lifecycle, a set of related concepts, or a recap after a long stretch. Not for quick Q&A, writing tasks, or personal conversations.
 argument-hint: "[what to draw, e.g. 'the current execution flow']"
 ---
 
@@ -13,7 +13,7 @@ A picture instead of a wall of text. Request: `$ARGUMENTS`
 ## 0. Invoked or proactive?
 
 - **Invoked** — the user ran `/show-dont-tell` or asked for a diagram: follow steps 1–4.
-- **Proactive** — you're drawing on your own initiative. **Only if you can render visuals inline in the conversation and have no shell in the user's working directory.** In Claude Code, don't draw proactively at all: delivery there writes files into the project and opens a PDF, which nobody should get unasked; the user runs `/show-dont-tell` when they want one. Where proactive drawing is allowed, read `references/proactive.md` for when and how often, then follow steps 2–3 and render inline.
+- **Proactive** — you're drawing on your own initiative. Read `references/proactive.md` for when and how often, then follow steps 2–3. Deliver as step 4 says, except in Claude Code: there an unasked diagram goes only to your session scratchpad, never to the note directory or the project, and the PDF isn't opened (`references/claude-code.md` → *Proactive diagrams*).
 
 Steps 1–3 decide and draw the diagram and apply everywhere. Step 4 delivers it, and differs by environment.
 
